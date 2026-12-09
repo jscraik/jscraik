@@ -42,6 +42,7 @@ By **harness**, I mean the operating layer around coding agents: entrypoints, re
 
 * **[Agent Skills Kit (Agent-Skills)](https://github.com/jscraik/Agent-Skills)** - Transitional skills kit being separated from the independent Skills SDK and Skills Foundry. The README explains current ownership and migration limits.
 * **[mKit](https://github.com/jscraik/mKit)** - MCP server boilerplate for Cloudflare Workers.
+* **[dots-exact-sha-gate-proof-20261209](https://github.com/jscraik/dots-exact-sha-gate-proof-20261209)** - Disposable hosted proof of exact-commit branch protection using synthetic tests
 * **[websites](https://github.com/jscraik/websites)** - Source for my Astro portfolio, documenting AI-assisted developer tooling and practical engineering work.
 * **[dots](https://github.com/jscraik/dots)** - Workstation configuration and Codex policy with a disposable-home preview and documented activation and rollback.
 * **[wSearch](https://github.com/jscraik/wSearch)** - Script-friendly Wikidata REST, SPARQL, and Action API queries from the terminal.
