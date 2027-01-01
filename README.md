@@ -42,9 +42,9 @@ By **harness**, I mean the operating layer around coding agents: entrypoints, re
 
 * **[Agent Skills Kit (Agent-Skills)](https://github.com/jscraik/Agent-Skills)** - Transitional skills kit being separated from the independent Skills SDK and Skills Foundry. The README explains current ownership and migration limits.
 * **[mKit](https://github.com/jscraik/mKit)** - MCP server boilerplate for Cloudflare Workers.
+* **[dots](https://github.com/jscraik/dots)** - Workstation configuration and Codex policy with a disposable-home preview and documented activation and rollback.
 * **[dots-exact-sha-gate-proof-20261209](https://github.com/jscraik/dots-exact-sha-gate-proof-20261209)** - Disposable hosted proof of exact-commit branch protection using synthetic tests
 * **[websites](https://github.com/jscraik/websites)** - Source for my Astro portfolio, documenting AI-assisted developer tooling and practical engineering work.
-* **[dots](https://github.com/jscraik/dots)** - Workstation configuration and Codex policy with a disposable-home preview and documented activation and rollback.
 * **[wSearch](https://github.com/jscraik/wSearch)** - Script-friendly Wikidata REST, SPARQL, and Action API queries from the terminal.
 * **[aStudio (Design-System)](https://github.com/jscraik/Design-System)** - UI workbench and component system for ChatGPT widgets and React apps.
 
@@ -66,6 +66,6 @@ Archived experiments remain available as historical source. Their archive status
 
 ---
 
-**Content reviewed:** 2026-11-24 · **Public repository inventory refreshed:** 2026-12-31
+**Content reviewed:** 2026-11-24 · **Public repository inventory refreshed:** 2027-01-01
 
 This profile is generated from [generate-readme.js](generate-readme.js). The inventory refresh date records generation, not a new test run or editorial review.
